@@ -1,0 +1,15 @@
+À : (adresse RH / candidature via careers.societegenerale.com, réf. 26000NTJ)
+Objet : Candidature PFE Data & IA (février 2027) – Yassine Sinif
+
+Madame, Monsieur,
+
+Étudiant en dernière année du cycle ingénieur en Intelligence Artificielle et Data Science à l'EMSI Casablanca, je souhaite candidater au stage PFE « Data & IA » (réf. 26000NTJ), d'une durée de 6 mois à partir de février 2027.
+
+Lors de mon stage chez Aptiv (juillet-août 2026), j'ai développé un assistant RAG agentique permettant d'interroger en langage naturel des rapports historiques, avec recherche sémantique, clustering de cas similaires et suggestion de causes, le tout en conservant les données sensibles on-premise. J'ai aussi conçu un module de maintenance prédictive et une plateforme de suivi de KPI. Ces travaux, ainsi que mes projets (Nexora AI : RAG on-premise, système multi-agents avec LangGraph, détection de plagiat par SBERT), correspondent à la nature de la mission proposée.
+
+Vous trouverez mon CV adapté en pièce jointe. Je reste disponible pour un entretien.
+
+Cordialement,
+Yassine Sinif
++212 6 23 84 25 35 | yassinsinif4@gmail.com
+GitHub : github.com/Inssaya | Portfolio : https://yassine-sinif.vercel.app
