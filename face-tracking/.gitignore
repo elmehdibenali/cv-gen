@@ -1,0 +1,4 @@
+models/
+*.mp4
+trajectories.csv
+__pycache__/
